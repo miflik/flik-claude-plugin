@@ -1,10 +1,10 @@
 {
-  "name": "flik",
-  "displayName": "Flik POS",
+  "name": "miflik",
+  "displayName": "Miflik POS",
   "version": "0.5.0",
   "description": "Manage and optimize your Flik point-of-sale business from Claude: sales and profit reports, stock and reordering, pricing and margins, client debt (fiado), expenses and shelf-check tasks (stock + expiry).",
   "author": {
-    "name": "Flik",
+    "name": "Miflik",
     "url": "https://miflik.com"
   },
   "homepage": "https://miflik.com",
@@ -17,6 +17,7 @@
     "inventory",
     "argentina",
     "flik",
+    "miflik",
     "punto-de-venta"
   ]
 }

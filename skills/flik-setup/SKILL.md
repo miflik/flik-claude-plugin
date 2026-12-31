@@ -15,7 +15,7 @@ Call `list_businesses` (no arguments).
 
 - **It returns businesses** → connected. Go to step 2.
 - **Authentication error / 401 / "not logged in"** → the user has not signed in yet. Explain how, depending on where they are:
-  - Claude Code: run `/mcp`, select `plugin:flik:flik`, choose *Authenticate*, and sign in with their Flik account in the browser.
+  - Claude Code: run `/mcp`, select `plugin:miflik:flik`, choose *Authenticate*, and sign in with their Flik account in the browser.
   - Claude desktop / Cowork / claude.ai: open *Customize → Connectors* (or the plugin's *Connectors* tab), find **Flik**, click *Connect*, and sign in.
   Then ask them to retry. Do not ask for passwords or tokens in the chat — sign-in only happens on miflik.com.
 - **No businesses** → their account has no business yet; they need to create one at https://miflik.com first.

@@ -1,4 +1,4 @@
-# Flik POS for Claude
+# Miflik POS for Claude
 
 Manage and optimize your [Flik](https://miflik.com) point-of-sale business by talking to Claude. The plugin connects Claude to your Flik account and adds guided workflows for the questions a store owner asks every day:
 
@@ -16,14 +16,14 @@ Claude always shows you the exact changes and asks before it writes anything to 
 
 ### Claude desktop, Cowork and claude.ai
 1. Go to **Customize → Plugins → Add marketplace** and enter `https://github.com/miflik/flik-claude-plugin`.
-2. Install **Flik POS**.
+2. Install **Miflik POS**.
 3. Open the plugin's **Connectors** tab, click **Connect** on Flik and sign in with your Flik account.
 
 ### Claude Code
 ```
 /plugin marketplace add miflik/flik-claude-plugin
-/plugin install flik@flik
-/mcp        # select plugin:flik:flik → Authenticate
+/plugin install miflik@miflik
+/mcp        # select plugin:miflik:flik → Authenticate
 ```
 
 Then ask something like *"¿cómo vengo esta semana?"*. If your account has several businesses, Claude will ask which one to work on.
@@ -31,7 +31,7 @@ Then ask something like *"¿cómo vengo esta semana?"*. If your account has seve
 ## What's inside
 
 - **Connector**: the Flik MCP server at `https://miflik.com/api/mcp`, which uses OAuth sign-in on miflik.com. The plugin contains no keys or credentials.
-- **Skills**: `flik-setup`, `business-health`, `stock-reorder`, `pricing-margins`, `receivables`, `expenses`, `tasks`. You can call them directly, e.g. `/flik:business-health semana`.
+- **Skills**: `flik-setup`, `business-health`, `stock-reorder`, `pricing-margins`, `receivables`, `expenses`, `tasks`. You can call them directly, e.g. `/miflik:business-health semana`.
 
 The plugin contains no hooks, mods or local code: Claude Code runs nothing from it on your machine, and its only server is the remote HTTP one in `.mcp.json`.
 

@@ -1,14 +1,14 @@
 {
-  "name": "flik",
+  "name": "miflik",
   "description": "Official Flik POS plugin for Claude: manage and optimize your point-of-sale business.",
   "owner": {
-    "name": "Flik",
+    "name": "Miflik",
     "url": "https://miflik.com"
   },
   "plugins": [
     {
-      "name": "flik",
-      "displayName": "Flik POS",
+      "name": "miflik",
+      "displayName": "Miflik POS",
       "description": "Manage and optimize your Flik point-of-sale business from Claude.",
       "source": "./"
     }
