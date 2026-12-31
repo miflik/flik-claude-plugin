@@ -37,7 +37,7 @@ The plugin contains no hooks, mods or local code: Claude Code runs nothing from 
 
 ## Privacy
 
-Claude only sees the data of the businesses you sign in to, and only when a tool is called. Access is granted per account through OAuth and can be revoked at any time by disconnecting the connector. Data is processed by Flik under the [Flik terms and privacy policy](https://miflik.com).
+Claude only sees the data of the businesses you sign in to, and only when a tool is called. Access is granted per account through OAuth and can be revoked at any time by disconnecting the connector. Data is processed by Flik under the Flik [terms of service](https://miflik.com/terms) and [privacy policy](https://miflik.com/privacy).
 
 ## Support
 

@@ -8,6 +8,7 @@
     "url": "https://miflik.com"
   },
   "homepage": "https://miflik.com",
+  "privacyPolicyUrl": "https://miflik.com/privacy",
   "license": "MIT",
   "keywords": [
     "pos",
